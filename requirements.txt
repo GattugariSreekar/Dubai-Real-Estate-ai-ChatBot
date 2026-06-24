@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+sqlalchemy
+mysql-connector-python
+openai
+langchain-openai
+pinecone-client
+pandas
+openpyxl
+spacy
+flair
+scikit-learn
+rapidfuzz
+numpy
